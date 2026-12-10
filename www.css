@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+  background-color: #ffffff;
+}
+a {
+  text-decoration: none;
+}
+
+/* ---------------- Цэс ---------------- */
+.huudas-1-header {
+  height: 44px;
+  background-color: #161617;
+}
+.menu-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1024px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.menu-1 a {
+  font-size: 12px;
+  color: #d6d6d6;
+}
+.menu-1 a:hover {
+  color: #ffffff;
+}
+.menu-1 .menu-logo {
+  font-size: 17px;
+}
+.menu-burger {
+  display: none;
+}
+
+/* ---------------- Дээд мэдэгдэл ---------------- */
+.huudas-1-deed-text {
+  font-size: 12px;
+  line-height: 1.4;
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+  text-align: center;
+  padding: 13px 16px;
+}
+.huudas-1-deed-text a {
+  color: #0066cc;
+}
+.huudas-1-deed-text sup {
+  font-size: 8px;
+}
+
+/* ---------------- Хуудас (ерөнхий) ---------------- */
+.huudas {
+  position: relative;
+  height: 580px;
+  overflow: hidden;
+  text-align: center;
+}
+.huudas-1,
+.huudas-2,
+.huudas-3 {
+  margin-bottom: 12px;
+}
+.light {
+  background-color: #f5f5f7;
+  color: #1d1d1f;
+}
+.dark {
+  background-color: #000000;
+  color: #f5f5f7;
+}
+.huudas-zurag {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+.huudas-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 43px 16px 0;
+  z-index: 1;
+}
+
+/* ---------------- Huudas 1, 2, 3 ---------------- */
+.huudas-burt-text-1 {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.07;
+}
+.huudas-burt-text-2 {
+  font-size: 28px;
+  line-height: 1.15;
+  padding-top: 6px;
+}
+
+/* ---------------- Товч ---------------- */
+.huudas-burt-button {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}
+.huudas-burt-button-1,
+.huudas-burt-button-2 {
+  border: 1px solid #0071e3;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 17px;
+  padding: 11px 21px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.huudas-burt-button-1 {
+  background-color: #0071e3;
+  color: #ffffff;
+}
+.huudas-burt-button-2 {
+  background-color: transparent;
+  color: #0071e3;
+}
+.dark .huudas-burt-button-2 {
+  border-color: #2997ff;
+  color: #2997ff;
+}
+.huudas-burt-button-1:hover,
+.huudas-burt-button-2:hover {
+  opacity: 0.85;
+}
+
+/* ---------------- Huudas 4 ---------------- */
+.huudas-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 12px;
+}
+.huudas-4-text-1 {
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.huudas-4-text-2 {
+  font-size: 21px;
+  line-height: 1.2;
+  padding-top: 6px;
+}
+.huudas-4 .huudas-burt-button-1,
+.huudas-4 .huudas-burt-button-2 {
+  font-size: 14px;
+  padding: 8px 16px;
+}
+.series {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ff453a;
+}
+.solongo i {
+  font-style: normal;
+}
+.ungu1 {
+  color: #f56300;
+}
+.ungu2 {
+  color: #e8388a;
+}
+.ungu3 {
+  color: #8e5bd9;
+}
+
+/* ---------------- Entertainment ---------------- */
+.entertainment {
+  padding: 56px 0 28px;
+  text-align: center;
+  color: #1d1d1f;
+}
+.entertainment h2 {
+  font-size: 40px;
+  font-weight: 600;
+  padding: 0 16px 36px;
+}
+.slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 7vw;
+  padding: 0 7vw;
+  scrollbar-width: none;
+}
+.slide {
+  position: relative;
+  flex: 0 0 min(980px, 85vw);
+  aspect-ratio: 980 / 524;
+  scroll-snap-align: start;
+}
+.slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide-info {
+  position: absolute;
+  left: 32px;
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #ffffff;
+  font-size: 14px;
+}
+.slide-info button {
+  border: none;
+  border-radius: 30px;
+  background-color: #ffffff;
+  color: #1d1d1f;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-top: 24px;
+}
+.dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #b4b4b8;
+}
+.dots .active {
+  background-color: #1d1d1f;
+}
+
+/* ---------------- Tablet (1023px-ээс бага) ---------------- */
+@media (max-width: 1023px) {
+  .menu-1 {
+    justify-content: flex-end;
+    gap: 28px;
+  }
+  .menu-1 .menu-logo {
+    margin-right: auto;
+  }
+  .menu-link {
+    display: none;
+  }
+  .menu-burger {
+    display: block;
+  }
+  .huudas-burt-text-1 {
+    font-size: 48px;
+  }
+  .huudas-burt-text-2 {
+    font-size: 24px;
+  }
+  .huudas-4-text-1 {
+    font-size: 28px;
+  }
+  .huudas-4-text-2 {
+    font-size: 17px;
+  }
+}
+
+/* ---------------- Утас (600px-ээс бага) ---------------- */
+@media (max-width: 600px) {
+  .huudas {
+    height: 500px;
+  }
+  .huudas-text {
+    padding-top: 36px;
+  }
+  .huudas-burt-text-1 {
+    font-size: 40px;
+  }
+  .huudas-burt-text-2 {
+    font-size: 21px;
+  }
+  .huudas-burt-button-1,
+  .huudas-burt-button-2 {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+  .huudas-4 {
+    grid-template-columns: 1fr;
+  }
+  .entertainment h2 {
+    font-size: 28px;
+  }
+  .slide-info {
+    left: 12px;
+    bottom: 12px;
+  }
+  .slide-info span {
+    display: none;
+  }
+}
