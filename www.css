@@ -310,3 +310,19 @@ a {
     display: none;
   }
 }
+
+/* ---------------- Хөл ---------------- */
+html {
+  scroll-behavior: smooth;
+}
+.footer-note {
+  padding: 16px;
+  font-size: 12px;
+  text-align: center;
+  color: #6e6e73;
+}
+
+picture {
+  display: block;
+  height: 100%;
+}
