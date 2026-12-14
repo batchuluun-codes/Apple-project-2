@@ -3,40 +3,41 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple</title>
+    <meta name="robots" content="noindex">
+    <title>Apple landing page (дадлагын төсөл)</title>
 
     <link rel="stylesheet" href="www.css">
   </head>
-  <body>
+  <body id="top">
     <!-- menu -->
     <div class="huudas-1-header">
       <div class="menu-1">
-        <a class="menu-logo" href="#">&#xF8FF;</a>
-        <a class="menu-link" href="#">Store</a>
-        <a class="menu-link" href="#">Mac</a>
-        <a class="menu-link" href="#">iPad</a>
-        <a class="menu-link" href="#">iPhone</a>
-        <a class="menu-link" href="#">Watch</a>
-        <a class="menu-link" href="#">Vision</a>
-        <a class="menu-link" href="#">AirPods</a>
-        <a class="menu-link" href="#">TV &amp; Home</a>
-        <a class="menu-link" href="#">Entertainment</a>
-        <a class="menu-link" href="#">Accessories</a>
-        <a class="menu-link" href="#">Support</a>
-        <a class="menu-icon menu-search" href="#">⌕</a>
-        <a class="menu-icon" href="#">🛍</a>
-        <a class="menu-icon menu-burger" href="#">☰</a>
+        <a class="menu-logo" href="#top">Apple</a>
+        <a class="menu-link" href="#products">Store</a>
+        <a class="menu-link" href="#mac">Mac</a>
+        <a class="menu-link">iPad</a>
+        <a class="menu-link" href="#iphone">iPhone</a>
+        <a class="menu-link" href="#watch">Watch</a>
+        <a class="menu-link">Vision</a>
+        <a class="menu-link">AirPods</a>
+        <a class="menu-link" href="#homepod">TV &amp; Home</a>
+        <a class="menu-link" href="#entertainment">Entertainment</a>
+        <a class="menu-link">Accessories</a>
+        <a class="menu-link">Support</a>
+        <a class="menu-icon menu-search">⌕</a>
+        <a class="menu-icon">🛍</a>
+        <a class="menu-icon menu-burger">☰</a>
       </div>
     </div>
 
     <p class="huudas-1-deed-text">
       Get $200–$650 in credit toward a new iPhone when you trade in iPhone 13 or
-      higher.<sup>1</sup> <a href="#">Shop iPhone ›</a>
+      higher.<sup>1</sup> <a href="#iphone">Shop iPhone ›</a>
     </p>
 
     <div>
       <!-- first section -->
-      <div class="huudas huudas-1 dark">
+      <div class="huudas huudas-1 dark" id="mac">
         <div class="huudas-text">
           <h2 class="huudas-burt-text-1">MacBook Pro</h2>
           <p class="huudas-burt-text-2">PROLED XDR Display</p>
@@ -45,7 +46,10 @@
             <button class="huudas-burt-button-2">Pre-order</button>
           </div>
         </div>
-        <img class="huudas-zurag" src="images/macbook.png" alt="MacBook Pro">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/macbook-mobile.png">
+          <img class="huudas-zurag" src="images/macbook.png" alt="MacBook Pro">
+        </picture>
       </div>
       <!-- second section -->
       <div class="huudas huudas-2 dark">
@@ -57,10 +61,13 @@
             <button class="huudas-burt-button-2">Order now</button>
           </div>
         </div>
-        <img class="huudas-zurag" src="images/m6.png" alt="MacBook Pro M6">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/m6-mobile.png">
+          <img class="huudas-zurag" src="images/m6.png" alt="MacBook Pro M6">
+        </picture>
       </div>
       <!-- third section -->
-      <div class="huudas huudas-3 light">
+      <div class="huudas huudas-3 light" id="iphone">
         <div class="huudas-text">
           <h2 class="huudas-burt-text-1">iPhone Duo</h2>
           <p class="huudas-burt-text-2">Hello, hello.</p>
@@ -69,10 +76,13 @@
             <button class="huudas-burt-button-2">Buy</button>
           </div>
         </div>
-        <img class="huudas-zurag" src="images/duo.png" alt="iPhone Duo">
+        <picture>
+          <source media="(max-width: 600px)" srcset="images/duo-mobile.png">
+          <img class="huudas-zurag" src="images/duo.png" alt="iPhone Duo">
+        </picture>
       </div>
       <!-- small product boxes -->
-      <div class="huudas-4">
+      <div class="huudas-4" id="products">
         <!-- box 1 -->
         <div class="huudas huudas-4-box-1 light">
           <div class="huudas-text">
@@ -98,7 +108,7 @@
           <img class="huudas-zurag" src="images/iphone18.png" alt="iPhone 18 Pro">
         </div>
         <!-- box 3 -->
-        <div class="huudas huudas-4-box-3 light">
+        <div class="huudas huudas-4-box-3 light" id="homepod">
           <div class="huudas-text">
             <h3 class="huudas-4-text-1">HomePod mini 2</h3>
             <p class="huudas-4-text-2">Sound in living color.</p>
@@ -110,9 +120,9 @@
           <img class="huudas-zurag" src="images/homepod.png" alt="HomePod mini 2">
         </div>
         <!-- box 4 -->
-        <div class="huudas huudas-4-box-4 dark">
+        <div class="huudas huudas-4-box-4 dark" id="watch">
           <div class="huudas-text">
-            <h3 class="huudas-4-text-1"><span class="apple">&#xF8FF;</span> WATCH</h3>
+            <h3 class="huudas-4-text-1"><span class="apple">Apple</span> WATCH</h3>
             <p class="series">SERIES 12</p>
             <p class="huudas-4-text-2">The most accurate heart rate sensing in a wearable.</p>
             <div class="huudas-burt-button">
@@ -125,7 +135,7 @@
         <!-- box 5 -->
         <div class="huudas huudas-4-box-5 light">
           <div class="huudas-text">
-            <h3 class="huudas-4-text-1"><span class="apple">&#xF8FF;</span> Upgrade Program</h3>
+            <h3 class="huudas-4-text-1"><span class="apple">Apple</span> Upgrade Program</h3>
             <p class="huudas-4-text-2">Love it. Lease it. Upgrade it.</p>
             <div class="huudas-burt-button">
               <button class="huudas-burt-button-1">Learn more</button>
@@ -137,7 +147,7 @@
         <!-- box 6 -->
         <div class="huudas huudas-4-box-6 light">
           <div class="huudas-text">
-            <h3 class="huudas-4-text-1"><span class="apple">&#xF8FF;</span> Card</h3>
+            <h3 class="huudas-4-text-1"><span class="apple">Apple</span> Card</h3>
             <p class="huudas-4-text-2">Get up to 3% Daily Cash back with every purchase.</p>
             <div class="huudas-burt-button">
               <button class="huudas-burt-button-1">Learn more</button>
@@ -149,7 +159,7 @@
       </div>
 
       <!-- entertainment -->
-      <div class="entertainment">
+      <div class="entertainment" id="entertainment">
         <h2>Endless entertainment.</h2>
         <div class="slider">
           <div class="slide">
@@ -170,5 +180,7 @@
         <div class="dots"><span class="active"></span><span></span><span></span></div>
       </div>
     </div>
+
+    <p class="footer-note">Сургалтын дадлагын төсөл. Apple компанитай холбоогүй, албан ёсны сайт биш.</p>
   </body>
 </html>
